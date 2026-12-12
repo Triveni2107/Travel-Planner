@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Planner - Explore the World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <h2>✈ Travel Planner</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#destinations">Explore</a>
+            <a href="#about">About</a>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Explore the World,<br>One Journey at a Time!</h1>
+
+            <p>
+                Discover beautiful destinations and plan
+                your next unforgettable adventure.
+            </p>
+
+            <div class="search-box">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Where do you want to go?"
+    >
+    <button id="searchBtn">Search</button>
+    <button id="showAllBtn">Show All</button>
+</div>
+        </div>
+
+    </section>
+
+    <!-- Travel Quote -->
+    <section class="quote-section">
+        <h2>✨ Travel Inspiration</h2>
+        <p id="homeQuote"></p>
+    </section>
+
+    <!-- Destinations -->
+    <section class="destinations" id="destinations">
+
+        <h2>Popular Destinations</h2>
+        <p class="section-description">
+            Find your perfect destination and start exploring!
+        </p>
+
+        <div class="destination-container" id="destinationContainer">
+
+            <!-- Goa -->
+            <div class="destination-card" data-name="goa">
+                <img
+                    src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600"
+                    alt="Goa Beach"
+                >
+                <div class="card-content">
+                    <h3>Goa</h3>
+                    <p>Beautiful beaches and exciting nightlife.</p>
+                    <p class="price">Starting from ₹5,999</p>
+                    <button class="details-btn">View Details</button>
+                    <div class="trip-details" hidden>
+                        <p><b>Duration:</b> 3 Days / 2 Nights</p>
+                        <p><b>Food:</b> Breakfast and dinner</p>
+                        <p><b>Stay:</b> Beachside hotel</p>
+                        <p><b>Transport:</b> AC Bus</p>
+                        <p><b>Places:</b> Baga Beach, Calangute Beach, Fort Aguada</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Manali -->
+            <div class="destination-card" data-name="manali">
+                <img
+                    src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=600"
+                    alt="Manali Mountains"
+                >
+                <div class="card-content">
+                    <h3>Manali</h3>
+                    <p>Enjoy mountains, snow and adventure.</p>
+                    <p class="price">Starting from ₹8,999</p>
+                    <button class="details-btn">View Details</button>
+                    <div class="trip-details" hidden>
+                        <p><b>Duration:</b> 4 Days / 3 Nights</p>
+                        <p><b>Food:</b> Breakfast and dinner</p>
+                        <p><b>Stay:</b> Mountain view hotel</p>
+                        <p><b>Transport:</b> AC Bus</p>
+                        <p><b>Places:</b> Solang Valley, Hadimba Temple, Mall Road</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kerala -->
+            <div class="destination-card" data-name="kerala">
+                <img
+                    src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600"
+                    alt="Kerala Backwaters"
+                >
+                <div class="card-content">
+                    <h3>Kerala</h3>
+                    <p>Experience greenery and peaceful backwaters.</p>
+                    <p class="price">Starting from ₹7,499</p>
+                    <button class="details-btn">View Details</button>
+                    <div class="trip-details" hidden>
+                        <p><b>Duration:</b> 4 Days / 3 Nights</p>
+                        <p><b>Food:</b> Breakfast and lunch</p>
+                        <p><b>Stay:</b> Resort and houseboat</p>
+                        <p><b>Transport:</b> AC Cab</p>
+                        <p><b>Places:</b> Munnar, Alleppey, Thekkady</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ooty -->
+            <div class="destination-card" data-name="ooty">
+                <img
+                    src="https://images.unsplash.com/photo-1593693411515-c20261bcad6e?w=600"
+                    alt="Ooty Hills"
+                >
+                <div class="card-content">
+                    <h3>Ooty</h3>
+                    <p>Relax among beautiful hills and tea gardens.</p>
+                    <p class="price">Starting from ₹4,999</p>
+                    <button class="details-btn">View Details</button>
+                    <div class="trip-details" hidden>
+                        <p><b>Duration:</b> 3 Days / 2 Nights</p>
+                        <p><b>Food:</b> Breakfast and dinner</p>
+                        <p><b>Stay:</b> Hill view hotel</p>
+                        <p><b>Transport:</b> AC Bus</p>
+                        <p><b>Places:</b> Ooty Lake, Botanical Garden, Doddabetta Peak</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jaipur -->
+            <div class="destination-card" data-name="jaipur">
+                <img
+                    src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=600"
+                    alt="Jaipur Palace"
+                >
+                <div class="card-content">
+                    <h3>Jaipur</h3>
+                    <p>Explore royal palaces and rich culture.</p>
+                    <p class="price">Starting from ₹6,499</p>
+                    <button class="details-btn">View Details</button>
+                    <div class="trip-details" hidden>
+                        <p><b>Duration:</b> 3 Days / 2 Nights</p>
+                        <p><b>Food:</b> Breakfast and dinner</p>
+                        <p><b>Stay:</b> Heritage hotel</p>
+                        <p><b>Transport:</b> AC Cab</p>
+                        <p><b>Places:</b> Hawa Mahal, Amber Fort, City Palace</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kashmir -->
+            <div class="destination-card" data-name="kashmir">
+                <img
+                    src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=600"
+                    alt="Kashmir Valley"
+                >
+                <div class="card-content">
+                    <h3>Kashmir</h3>
+                    <p>Discover paradise with stunning landscapes.</p>
+                    <p class="price">Starting from ₹11,999</p>
+                    <button class="details-btn">View Details</button>
+                    <div class="trip-details" hidden>
+                        <p><b>Duration:</b> 5 Days / 4 Nights</p>
+                        <p><b>Food:</b> Breakfast and dinner</p>
+                        <p><b>Stay:</b> Hotel and houseboat</p>
+                        <p><b>Transport:</b> Private Cab</p>
+                        <p><b>Places:</b> Srinagar, Gulmarg, Pahalgam</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noResults" hidden>
+            Sorry! No matching destinations found.
+        </p>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <h2>About Travel Planner</h2>
+        <p>
+            Travel Planner helps you discover exciting destinations,
+            explore travel packages and plan memorable journeys
+            with ease.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Travel Planner | Explore. Experience. Enjoy.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
